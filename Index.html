@@ -1,0 +1,222 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#07131f">
+  <meta name="description" content="NEXORA explores renewable energy, smart infrastructure and emerging technologies from Nampula, Mozambique.">
+  <title>NEXORA | Powering Tomorrow. Engineering Today.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="announcement">
+    <span class="status-dot"></span>
+    <span data-i18n="announcement">Independent technology & energy portfolio · Nampula, Mozambique</span>
+  </div>
+
+  <header class="site-header" id="top">
+    <a class="brand" href="#top" aria-label="NEXORA home">
+      <span class="brand-mark">N<span>X</span></span>
+      <span class="brand-name">NEXORA<small>ENERGY & TECHNOLOGY</small></span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="main-nav" id="mainNav">
+      <a href="#top">Home</a>
+      <a href="#about" data-i18n="navAbout">About</a>
+      <a href="#solutions" data-i18n="navSolutions">Solutions</a>
+      <a href="#focus" data-i18n="navFocus">Focus areas</a>
+      <a href="#vision" data-i18n="navVision">Vision</a>
+      <a href="#contact" class="nav-contact" data-i18n="navContact">Contact us <span>↗</span></a>
+      <label class="language-wrap">
+        <span class="sr-only">Select language</span>
+        <select id="languageSelect" aria-label="Select language">
+          <option value="en">EN</option><option value="pt">PT</option>
+          <option value="fr">FR</option><option value="es">ES</option>
+          <option value="ar">AR</option><option value="zh">中文</option>
+        </select>
+      </label>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-image" role="img" aria-label="Solar panels at sunset"></div>
+      <div class="hero-shade"></div>
+      <div class="hero-content container">
+        <p class="eyebrow"><span></span><span data-i18n="heroEyebrow">ENERGY · ENGINEERING · TECHNOLOGY</span></p>
+        <h1 data-i18n="heroTitle">Powering tomorrow.<br><em>Engineering today.</em></h1>
+        <p class="hero-copy" data-i18n="heroText">Exploring the technologies shaping a more resilient, connected and sustainable world.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#solutions" data-i18n="exploreSolutions">Explore our focus <span>↗</span></a>
+          <a class="text-link" href="#about" data-i18n="discoverNexora">Discover NEXORA <span>↓</span></a>
+        </div>
+        <div class="hero-note"><span class="line"></span><span data-i18n="heroNote">Rooted in Mozambique. Looking beyond borders.</span></div>
+      </div>
+      <div class="hero-index"><span id="heroSlideNumber">01</span><span class="index-line"></span><span>04</span></div>
+      <div class="hero-slider-controls" aria-label="Hero slideshow controls">
+        <button type="button" id="heroPrev" aria-label="Previous image">←</button>
+        <div class="hero-dots" id="heroDots">
+          <button class="active" type="button" aria-label="Show image 1"></button>
+          <button type="button" aria-label="Show image 2"></button>
+          <button type="button" aria-label="Show image 3"></button>
+          <button type="button" aria-label="Show image 4"></button>
+        </div>
+        <button type="button" id="heroNext" aria-label="Next image">→</button>
+        <button type="button" id="heroPause" aria-label="Pause slideshow">Ⅱ</button>
+      </div>
+    </section>
+
+    <section class="intro section-pad" id="about">
+      <div class="container intro-grid">
+        <div>
+          <p class="eyebrow dark"><span></span><span data-i18n="aboutEyebrow">A PLATFORM FOR WHAT'S NEXT</span></p>
+          <h2 data-i18n="aboutTitle">Technology should move<br><em>the world forward.</em></h2>
+        </div>
+        <div class="intro-copy">
+          <p data-i18n="aboutText">NEXORA is an independent portfolio and emerging-technology initiative exploring the intersection of energy, engineering and digital innovation. We research ideas, develop concepts and share perspectives on systems that can help communities and industries become more resilient.</p>
+          <a class="underlined-link" href="#vision" data-i18n="readVision">Read our vision <span>↗</span></a>
+        </div>
+      </div>
+      <div class="container stat-strip">
+        <div><strong>01</strong><span data-i18n="statOne">Energy transition</span></div>
+        <div><strong>02</strong><span data-i18n="statTwo">Digital infrastructure</span></div>
+        <div><strong>03</strong><span data-i18n="statThree">Emerging technologies</span></div>
+      </div>
+    </section>
+
+    <section class="solutions section-pad" id="solutions">
+      <div class="container">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow"><span></span><span data-i18n="solutionsEyebrow">WHAT WE EXPLORE</span></p>
+            <h2 data-i18n="solutionsTitle">Ideas into <em>possibility.</em></h2>
+          </div>
+          <p data-i18n="solutionsIntro">A connected view of the systems, technologies and infrastructure shaping tomorrow.</p>
+        </div>
+        <div class="solution-grid">
+          <article class="solution-card solution-large">
+            <img src="https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1400&q=85" alt="Solar panels under a clear sky" loading="lazy">
+            <div class="card-overlay"></div>
+            <div class="card-content">
+              <span class="card-number">01 / ENERGY</span>
+              <h3 data-i18n="solarTitle">Renewable energy</h3>
+              <p data-i18n="solarText">Solar power, energy access and sustainable infrastructure concepts.</p>
+              <a href="#contact" aria-label="Discuss renewable energy">↗</a>
+            </div>
+          </article>
+          <article class="solution-card">
+            <img src="https://images.unsplash.com/photo-1473341304170-971190b7b4d8?auto=format&fit=crop&w=1000&q=85" alt="Electricity transmission infrastructure" loading="lazy">
+            <div class="card-overlay"></div>
+            <div class="card-content">
+              <span class="card-number">02 / SYSTEMS</span>
+              <h3 data-i18n="smartTitle">Smart energy</h3>
+              <p data-i18n="smartText">Intelligent monitoring, efficiency and energy management.</p>
+              <a href="#contact" aria-label="Discuss smart energy">↗</a>
+            </div>
+          </article>
+          <article class="solution-card">
+            <img src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=1000&q=85" alt="Modern data centre server racks" loading="lazy">
+            <div class="card-overlay"></div>
+            <div class="card-content">
+              <span class="card-number">03 / DIGITAL</span>
+              <h3 data-i18n="digitalTitle">Digital infrastructure</h3>
+              <p data-i18n="digitalText">Cloud, connectivity, cybersecurity and resilient digital systems.</p>
+              <a href="#contact" aria-label="Discuss digital infrastructure">↗</a>
+            </div>
+          </article>
+          <article class="solution-card solution-wide">
+            <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=1400&q=85" alt="Earth at night from space" loading="lazy">
+            <div class="card-overlay"></div>
+            <div class="card-content">
+              <span class="card-number">04 / FRONTIER</span>
+              <h3 data-i18n="emergingTitle">Emerging technology</h3>
+              <p data-i18n="emergingText">Artificial intelligence, automation and next-generation technologies.</p>
+              <a href="#contact" aria-label="Discuss emerging technology">↗</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="focus section-pad" id="focus">
+      <div class="container focus-grid">
+        <div class="focus-copy">
+          <p class="eyebrow dark"><span></span><span data-i18n="focusEyebrow">OUR AREAS OF INTEREST</span></p>
+          <h2 data-i18n="focusTitle">Built around<br><em>real-world challenges.</em></h2>
+          <p data-i18n="focusText">We look at technology not in isolation, but as part of the wider systems people, businesses and communities depend on.</p>
+          <a class="underlined-link" href="#contact" data-i18n="startConversation">Start a conversation <span>↗</span></a>
+        </div>
+        <div class="focus-list">
+          <div><span>01</span><strong data-i18n="focusOne">Energy access & resilience</strong><span class="plus">↗</span></div>
+          <div><span>02</span><strong data-i18n="focusTwo">Cloud & cybersecurity</strong><span class="plus">↗</span></div>
+          <div><span>03</span><strong data-i18n="focusThree">AI systems & governance</strong><span class="plus">↗</span></div>
+          <div><span>04</span><strong data-i18n="focusFour">Critical infrastructure</strong><span class="plus">↗</span></div>
+          <div><span>05</span><strong data-i18n="focusFive">Engineering & innovation</strong><span class="plus">↗</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="vision" id="vision">
+      <div class="vision-image"></div>
+      <div class="vision-overlay"></div>
+      <div class="container vision-content">
+        <p class="eyebrow"><span></span><span data-i18n="visionEyebrow">THE LONG VIEW</span></p>
+        <h2 data-i18n="visionTitle">A more resilient future<br>is <em>designed today.</em></h2>
+        <p data-i18n="visionText">Our ambition is to grow from a research-led initiative in Nampula into an internationally connected platform for energy and emerging technology thinking.</p>
+        <a class="button button-light" href="#contact" data-i18n="connectWithUs">Connect with us <span>↗</span></a>
+      </div>
+    </section>
+
+    <section class="contact section-pad" id="contact">
+      <div class="container contact-grid">
+        <div>
+          <p class="eyebrow dark"><span></span><span data-i18n="contactEyebrow">LET'S CONNECT</span></p>
+          <h2 data-i18n="contactTitle">Have a question<br>or an <em>idea?</em></h2>
+          <p class="contact-lead" data-i18n="contactText">For conversations, research collaboration and professional enquiries, get in touch.</p>
+          <div class="contact-details">
+            <a href="mailto:petras.g.kulyumba@gmail.com"><span>EMAIL</span>petras.g.kulyumba@gmail.com ↗</a>
+            <a href="tel:+258880518729"><span>PHONE</span>+258 880 518 729 ↗</a>
+            <a href="https://wa.me/258880518729" target="_blank" rel="noopener"><span>WHATSAPP</span>Start a conversation ↗</a>
+          </div>
+        </div>
+        <form class="contact-form" id="contactForm">
+          <label for="name" data-i18n="formName">Your name</label>
+          <input id="name" name="name" type="text" placeholder="Full name" required>
+          <label for="email" data-i18n="formEmail">Email address</label>
+          <input id="email" name="email" type="email" placeholder="you@example.com" required>
+          <label for="subject" data-i18n="formSubject">Subject</label>
+          <input id="subject" name="subject" type="text" placeholder="How can we connect?">
+          <label for="message" data-i18n="formMessage">Your message</label>
+          <textarea id="message" name="message" rows="4" placeholder="Write your message..." required></textarea>
+          <button class="button button-primary submit-button" type="submit"><span data-i18n="sendMessage">Prepare email</span><span>↗</span></button>
+          <p class="form-note" data-i18n="formNote">This form opens your email application. It does not send data to a server.</p>
+          <p class="form-status" id="formStatus" role="status"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-top">
+      <a class="brand footer-brand" href="#top">
+        <span class="brand-mark">N<span>X</span></span>
+        <span class="brand-name">NEXORA<small>ENERGY & TECHNOLOGY</small></span>
+      </a>
+      <p data-i18n="footerTagline">Powering Tomorrow. Engineering Today.</p>
+      <a class="back-top" href="#top" data-i18n="backTop">Back to top ↑</a>
+    </div>
+    <div class="container footer-bottom">
+      <span>© <span id="year"></span> NEXORA. <span data-i18n="rights">All rights reserved.</span></span>
+      <span data-i18n="footerNote">An independent portfolio concept · Nampula, Mozambique</span>
+    </div>
+  </footer>
+</body>
+</html>
+
